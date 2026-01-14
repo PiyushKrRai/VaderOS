@@ -47,8 +47,6 @@ RUN rpm-ostree install \
     gcc \
     make
 
-RUN chsh -s /usr/bin/fish
-
     
 ### LINTING
 ## Verify final image and contents are correct.

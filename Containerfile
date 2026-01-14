@@ -40,6 +40,15 @@ RUN rpm-ostree install \
     htop \
     tmux \
     fastfetch
+
+RUN rpm-ostree install \
+    nodejs \
+    python3 \
+    gcc \
+    make
+
+RUN chsh -s /usr/bin/fish
+
     
 ### LINTING
 ## Verify final image and contents are correct.
